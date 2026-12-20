@@ -1,4 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: NoorderzijdeRP Regels
+  title: ZuidStad Roleplay
   structure:
-    - path: ./
+    - type: space
+      key: space-1
+      title: ZuidStad Roleplay
+      path: zuidstad-roleplay
+      default: true
+      content:
+        directory: ./zuidstad-roleplay
