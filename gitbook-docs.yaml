@@ -1,5 +1,10 @@
 site:
   title: NoorderzijdeRP Regels
   structure:
-    - title: Wetboek
-      path: ./
+    - type: section
+      title: Wetboek
+      children:
+        - type: space
+          title: Regels
+          source:
+            path: ./
