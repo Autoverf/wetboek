@@ -1,3 +1,5 @@
-root: ./
-structure:
-  summary: SUMMARY.md
+site:
+  title: NoorderzijdeRP Regels
+  structure:
+    - title: Wetboek
+      path: ./
